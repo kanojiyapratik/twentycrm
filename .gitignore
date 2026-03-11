@@ -48,6 +48,11 @@ dump.rdb
 .react-email/
 
 mcp.json
+
+# Tikidan integration files
+tikidan/
+*.tikidan.json
+tikidan-*.*
 /.junie/
 TRANSLATION_QA_REPORT.md
 .playwright-mcp/
